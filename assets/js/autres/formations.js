@@ -5,7 +5,7 @@ const formations = [
     titre: "DEC en Technique de l’informatique, Jeux vidéo",
     date: "Août 2024 à Maintennat",
     court: "Collège Bart, Québec",
-    long: "[Cours marquants, projets de session, travaux d’équipe.]",
+    long: "Projet pratique Unity, Apprentissage de langage comme C++, C, Python, Kotlin, SQL. Le but était de comprendre c'est quoi l'univers du développemnt de jeu vidéo.",
     comp: ["C++", "C#", "Python", "Git", "Unity", "Unreal Engine", "Raylib", "React", "Node.js", "Kotlin", "SQL"],
     image: "",
     media: [{ t: "img", label: "Image 1" }],
