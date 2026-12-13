@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>EZECK-BOT · Portfolio d’Ezéchiel Touré</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="#haut">EZECK<b>-</b>BOT</a>
+      <nav aria-label="Navigation principale">
+        <a href="#presentation">Présentation</a>
+        <a href="#experiences">Expériences</a>
+        <a href="#formations">Formations</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Vidéo d’ouverture : remplace le <p> par <video autoplay muted loop playsinline src="montage.mp4"></video> -->
+  <section class="hero" id="haut" aria-label="Vidéo d’ouverture">
+    <p>Ici, ta vidéo de montage en boucle</p>
+    <video autoplay muted loop playsinline src="assets/videos/VideoMenu.mp4"></video>
+  </section>
+
+  <main>
+    <section id="presentation"></section>
+    <section id="experiences"></section>
+    <section id="formations"></section>
+    <section id="projets"></section>
+    <section id="contact"></section>
+  </main>
+
+  <footer>© 2026 Ezéchiel Touré</footer>
+
+  <!-- Fenêtre de détails (remplie par js/popup.js) -->
+  <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="dlg">
+      <button class="close" id="mClose" aria-label="Fermer">✕</button>
+      <div class="media" id="mMedia"></div>
+      <div class="info">
+        <div class="meta"><h3 id="mTitle"></h3><span id="mDate"></span></div>
+        <div id="mDesc"></div>
+        <div id="mLiens" class="liens"></div>
+        <h4>Compétences</h4>
+        <ul class="skills" id="mSkills"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="assets/js/script.js"></script>
+</body>
+</html>
